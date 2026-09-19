@@ -71,65 +71,23 @@ export function About() {
 
         <ul className="space-y-2 text-sm leading-relaxed px-4 py-4 md:px-6 md:py-4 text-foreground list-disc list-outside ml-4">
           <p className="marker:text-muted-foreground pl-0 marker:text-xs">
-            Hi there! I am <strong>Mujtaba</strong>, and I like to build things.
-            I am a <strong>full-stack developer</strong> with expertise in
-            building AI-driven, scalable applications. I take pride in turning
-            manual, error-prone processes into{" "}
-            <strong>something automated and hands-off</strong>. I love creating
-            thoughtful, inclusive products and have a sharp eye for the little
-            details that{" "}
-            <strong>separate a good product from an exceptional one.</strong>
+            Hi there! I am a full-stack developer with expertise in building
+            AI-driven, scalable applications. I build automations that keeps
+            enterprise systems running smoothly by day and tinker with strange
+            little side projects by night. Occasionally both happen at the same
+            time.
           </p>
 
           <p className="marker:text-muted-foreground pl-0 marker:text-xs">
-            I enjoy working across the stack using{" "}
-            <strong>Next.js, React,Python and FastAPI</strong>, but what really
-            pulls me in is the intersection of coding and intelligent
-            automation. I have built a <strong>Python-based AI agent</strong>{" "}
-            that automatically routes Production system support tickets to the
-            relevant team, increasing SLA adherence. During my internship at
-            WeCommit, I scaled a hotel data pipeline to handle{" "}
-            <strong>10,000+</strong> records and integrated an LLM to hit{" "}
-            <strong>95%</strong> accuracy in automated name extraction,
-            eliminating manual data cleaning entirely.
+            I am currently a Software Developer at Accenture, where I work on
+            the SAP Basis team, building tools that keep production systems
+            humming. Previously, I interned at WeCommit, where I scaled a hotel
+            data pipeline to 10,000+ records and built an SNS automation system.
           </p>
 
           <p className="marker:text-muted-foreground pl-0 marker:text-xs">
-            Outside work, I like to build things that actually{" "}
-            <strong>solve a real itch</strong>. I created{" "}
-            <Link
-              href="https://magicmirrorai.vercel.app/"
-              target="_blank"
-              className="underline underline-offset-4"
-            >
-              <strong>Magic Mirror</strong>
-            </Link>
-            {""}, an AI-powered virtual try-on tool helps people{" "}
-            <strong>make smarter purchasing decisions</strong> by seeing how
-            clothes look on them. I also recently built{" "}
-            <Link
-              href="https://github.com/mujtabamohamed/snipAI/"
-              target="_blank"
-              className="underline underline-offset-4"
-            >
-              <strong>SnipAI</strong>
-            </Link>
-            {""}, a video clipper for a friend who runs a small podcast, it
-            transcribes full episodes, uses an LLM to identify the most
-            viral-worthy moments, then automatically crops and captions them
-            into ready-to-post <strong>short-form clips</strong>, helping them
-            turn a single episode into multiple pieces of content. These
-            projects have shaped how I think about building software, not just
-            well-crafted, but <strong>genuinely useful</strong>.
-          </p>
-
-          <p className="marker:text-muted-foreground pl-0 marker:text-xs">
-            In my spare time, you can usually find me{" "}
-            <strong>
-              lifting weights, playing football and reading about History or
-              Geopolitics
-            </strong>
-            .
+            In my free time, I lift weights, play football, and go down way too
+            many history and geopolitics rabbit holes.
           </p>
         </ul>
       </div>
