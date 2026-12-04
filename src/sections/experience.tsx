@@ -10,10 +10,10 @@ const experiences: AccordionItem[] = [
     image: "/experience/accenture.png",
     title: "Accenture",
     current: true,
-    subtitle: "SAP Basis Administrator | Nov.2025 - Present | Mumbai, India",
+    subtitle: "Software Engineer | Nov.2025 - Present | Mumbai, India",
     content: (
       <>
-        <ul className="list-disc text-xs md:text-base space-y-3">
+        {/* <ul className="list-disc text-xs md:text-base space-y-3">
           <li className="marker:text-muted-foreground text-foreground">
             Developed foundational expertise in enterprise system administration
             and infrastructure support through structured SAP Basis training,
@@ -35,7 +35,7 @@ const experiences: AccordionItem[] = [
             role-modification requests by resolving second-line SAP Security
             support tickets in a live production environment
           </li>
-        </ul>
+        </ul> */}
         <div className="flex flex-wrap gap-2">
           {["SAP Basis", "SAP Security", "GRC", "Role Management"].map(
             (tech) => (
